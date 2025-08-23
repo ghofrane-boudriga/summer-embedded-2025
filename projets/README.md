@@ -16,5 +16,5 @@ Simulation sur **Tinkercad** d’un système de feux de circulation avec bouton 
 - Le bouton piéton déclenche un cycle spécifique.
 
 ## Capture écran
-*(à insérer depuis Tinkercad)*
+(à insérer depuis Tinkercad)
 
