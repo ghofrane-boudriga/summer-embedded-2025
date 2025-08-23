@@ -1,5 +1,5 @@
 # Notes
-Ce dossier contient mes résumés et fiches de révision (Markdown).
+Ce dossier contient mes résumés et fiches de révision .
 
 - `c_pointers.md` : résumé sur les pointeurs
 - `rtos_intro.md` : introduction au FreeRTOS
